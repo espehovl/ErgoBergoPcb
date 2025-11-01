@@ -2844,6 +2844,10 @@
 		(uuid "5974c862-f81b-44de-8aad-b7a1a33d29cd")
 	)
 	(no_connect
+		(at 189.23 46.99)
+		(uuid "5c36ea24-9368-4e26-ac3b-74f3d72843d5")
+	)
+	(no_connect
 		(at 201.93 57.15)
 		(uuid "69ebf710-ece3-4943-bda5-c0650b824bc4")
 	)
@@ -4261,28 +4265,6 @@
 			)
 		)
 	)
-	(global_label "LED3"
-		(shape input)
-		(at 189.23 46.99 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "32048b3a-a492-48bb-8078-1fb08abc0661")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.5882 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "Row5"
 		(shape input)
 		(at 189.23 69.85 180)
@@ -4789,28 +4771,6 @@
 			)
 		)
 	)
-	(global_label "LED3"
-		(shape input)
-		(at 242.57 87.63 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b678ab03-b227-49db-9a40-e28021f7e9f5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.9282 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "GND"
 		(shape input)
 		(at 267.97 135.89 270)
@@ -5071,28 +5031,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 257.81 87.63 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "faaa594c-17ba-460b-aa8e-50755094e0d4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 264.6657 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -8109,73 +8047,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 254 87.63 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "747890c5-55ba-4c1a-8820-788e1d1cf434")
-		(property "Reference" "LED3"
-			(at 255.5875 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 255.5875 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 254 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 254 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 254 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "adc61c91-b057-450b-9d2d-cf407ed4e4f5")
-		)
-		(pin "2"
-			(uuid "bbadab9f-85db-4d0b-9e4f-5f8b1c22aa09")
-		)
-		(instances
-			(project "ErgoBoard"
-				(path "/015132ec-b881-462f-8b7a-62d25f44312b"
-					(reference "LED3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 124.46 88.9 270)
 		(unit 1)
@@ -8845,73 +8716,6 @@
 			(project "ErgoBoard"
 				(path "/015132ec-b881-462f-8b7a-62d25f44312b"
 					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 246.38 87.63 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ab08037f-4d3d-4460-8756-a50672833159")
-		(property "Reference" "R3"
-			(at 246.38 81.28 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R"
-			(at 246.38 83.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 246.38 89.408 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 246.38 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 246.38 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ded34b7a-d31f-45a6-b2a0-6473b708cc2b")
-		)
-		(pin "1"
-			(uuid "bf81e4ca-6cb7-43bb-bc0f-9ab1130187ae")
-		)
-		(instances
-			(project "ErgoBoard"
-				(path "/015132ec-b881-462f-8b7a-62d25f44312b"
-					(reference "R3")
 					(unit 1)
 				)
 			)
